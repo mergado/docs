@@ -45,6 +45,9 @@ sections: [
 # path (e.g. on GitHub pages) leave off the trailing slash, e.g. /my-project
 baseurl: '/docs'
 
+# Protocol and host the site is served from, without the baseurl
+url: 'https://mergado.github.io'
+
 # Dates are not included in permalinks
 permalink: none
 
@@ -60,6 +63,7 @@ exclude: ['bin', 'README.md', 'vendor']
 # Sass settings
 sass:
     style: compressed
+    sourcemap: never
 
 # Use the kramdown Markdown renderer
 markdown: kramdown
