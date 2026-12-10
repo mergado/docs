@@ -7,6 +7,6 @@ active_item: ""
 order: 3
 ---
 
-Mergado API endpoints and resources are documented in Apiary:
+Endpoints and resources accessible via **Mergado API** are documented here:
 
-* [docs.mergado.apiary.io](http://docs.mergado.apiary.io/)
+**[https://api-docs.mergado.com/?api=mergado-api](https://api-docs.mergado.com/?api=mergado-api)**

@@ -16,7 +16,7 @@ export, project                   | export, projekt                      | An ex
 e-shop                            | e-shop                               | In Mergado, new exports are automatically assigned to an e-shop. Each e-shop may contain several exports.
 import, synchronization           | import, synchronizace                | The process of loading products from a data feed into Mergado's database.
 application of rules              | aplikace pravidel                    | The process of applying users' changes on products to an export.
-export of products                | export produktů                      | The process where products are transfered from Mergado's internal database back into an XML feed. 
+export of products                | export produktů                      | The process where products are transfered from Mergado's internal database back into an XML feed.
 input feed, input file            | vstupní feed, vstupní soubor         | The feed Mergado downloads and imports into its database.
 output feed, output file          | výstupní feed, výstupní soubor       | The feed which is created when Mergado exports products from its database in a file.
 owner                             | vlastník                             | Owner of an e-shop in Mergado is the user who created an e-shop by importing its first XML feed.
@@ -38,7 +38,7 @@ notification                      | oznámení, upomínka, notifikace       | Me
 application, app, **extension**    | aplikace, **rozšíření**              | Apps (called **extensions** in client-facing communication) are programs created by external developers which add new features to Mergado. **Developer docs use the term *app*; Mergado Store and all client-facing materials use the term *extension*. Both refer to the same thing.**
 production stage                  | produkční instalace aplikace         | Version (or revision) of an app (extension) which is available to all users in Mergado.
 development stage                 | aplikace ve fázi vývoje              | Version (or revision) of an app (extension) which is available only to its developers.
-format                            | formát                               | Feeds are usually XML files created according to chosen XML specifications. Feed's specification is called a format. 
+format                            | formát                               | Feeds are usually XML files created according to chosen XML specifications. Feed's specification is called a format.
 input format                      | vstupní formát                       | The format of the feed imported into Mergado.
 output format                     | výstupní formát                      | The format of the feed exported from Mergado.
 input data                        | vstupní data                         | Data of products imported into Mergado which were not yet processed by any rules.
@@ -73,6 +73,5 @@ Accounts              | Website where users register and manage their account.
 (Mergado) Keychain    | A core app where users manage connections with other services like Heureka, Google Analytics and so on.
 Markdown              | Simple markup language easily readable by people as well as computer.
 OAuth2                | Authorization protocol.
-Apiary                | A platform that provides tools for the design, development, and documentation of APIs.
 Sentry                | Open source web service for error tracking.
 MQL                   | Mergado Query Language. A declarative language developed specifically for selections in Mergado.
