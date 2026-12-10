@@ -68,7 +68,7 @@ For example, the definition of the rule `rewriting` looks like this:
 }
 ```
 
-As we mentioned previously, this rule rewrites the current value with a new one usually chosen by the user (or by an app). When you want an app to instantiate a new rule using [our API](http://docs.mergado.apiary.io/#reference/rules), you must provide the following information:
+As we mentioned previously, this rule rewrites the current value with a new one usually chosen by the user (or by an app). When you want an app to instantiate a new rule using [our API](https://api-docs.mergado.com/?api=mergado-api#/Rules), you must provide the following information:
 
 - `type` -- The type of rule to instantiate.
 - `data` -- A list of objects in case of `1:N` relationship or an object in case of `1:1` relationship. Each object represents a rule-specific data for the rule instantiation. The field `fields` defines the name, type and other information of each field of the object for instantiation.

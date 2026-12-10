@@ -1,4 +1,4 @@
-@use 'variables' as vars;
+﻿@use 'variables' as vars;
 
 *,
 *:after,
@@ -283,13 +283,10 @@ h6 {
 }
 
 h2,
-h3 {
-    margin: 40px 0 20px 0
-}
-
+h3,
 h4,
 h5 {
-    margin: 20px 0 10px 0
+    margin: 16px 0 8px 0
 }
 
 h1:first-child:not(.keep-margin),
@@ -388,6 +385,7 @@ header.with-icon .popup.hint {
 .text-content ol,
 .text-content blockquote {
     margin: 20px 0;
+    margin-top: 2px;
 }
 
 .text-block p,
