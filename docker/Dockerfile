@@ -1,7 +1,7 @@
-FROM ruby:3.2-alpine3.18
+FROM ruby:3.4-alpine
 
 # build-base - Needed to compile native extensions (e.g. nokogiri).
-# libffi-dev - Required by ffi gem (used by github-pages).
+# libffi-dev - Required by ffi gem (used by jekyll's file watcher).
 # yaml-dev - Required by psych, which is a YAML parser used by Jekyll.
 # zlib-dev - Used by various gems (including gzip support).
 RUN apk add --no-cache \
@@ -23,8 +23,7 @@ USER jekyll
 
 COPY --chown=jekyll:jekyll Gemfile Gemfile.lock ./
 
-RUN gem install bundler -v 2.4.22 && \
-    bundle install
+RUN bundle install
 
 EXPOSE 4000
 CMD ["bundle", "exec", "jekyll", "serve"]
